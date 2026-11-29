@@ -1,0 +1,10 @@
+# CAD backup and temporary files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.blend1
+*.blend2
+*.[0-9][0-9][0-9][0-9].rvt
+*.rws
+plot.log

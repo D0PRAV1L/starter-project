@@ -1,0 +1,6 @@
+# Store CAD and model files exactly as exported (no line-ending conversion)
+*.ifc   binary
+*.dwg   binary
+*.rvt   binary
+*.blend binary
+*.pdf   binary
